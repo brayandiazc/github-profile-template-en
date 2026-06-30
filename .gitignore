@@ -1,0 +1,20 @@
+# ==============================================================================
+# .gitignore — GitHub profile template
+# ==============================================================================
+
+# ── Operating system ──────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editors / IDE ─────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*~
+
+# ── AI configuration (local only, not user-facing) ────────────────────────
+# All AI tooling used to maintain this template lives only locally.
+# It is not versioned, so the public repo stays clean.
+.claude/
+AGENTS.md
+CLAUDE.md
