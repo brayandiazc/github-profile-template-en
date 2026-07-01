@@ -38,18 +38,13 @@
 - **AI & Automation:** [OpenAI, Gemini, LangChain, n8n]
 - **Methodologies:** [Agile/Scrum, TDD, Git/GitHub]
 
-## 📱 Find Me
+## 💬 Contact
 
 ✏️ Replace the links with your profiles and keep only the ones you use.
 
+Have a project in mind or need technical advice? Reach out or follow me here:
+
+[![Email](https://img.shields.io/badge/Email-youremail@example.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:youremail@example.com)
 [![Website](https://img.shields.io/badge/Web-yourwebsite.dev-000?style=flat&logo=google-chrome)](https://yourwebsite.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yourusername-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/yourusername)
 [![GitHub](https://img.shields.io/badge/GitHub-yourusername-181717?style=flat&logo=github)](https://github.com/yourusername)
-
-## 💬 Contact
-
-Have a project in mind or need technical advice?
-
-📧 [youremail@example.com](mailto:youremail@example.com)  
-💼 [linkedin.com/in/yourusername](https://linkedin.com/in/yourusername)  
-🌐 [yourwebsite.dev](https://yourwebsite.dev)

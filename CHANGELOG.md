@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Merge the **Find Me** and **Contact** sections into a single **Contact** section
+  (social badges + email badge), removing duplicated links.
+
 ## [1.0.0] - 2026-06-30
 
 ### Added

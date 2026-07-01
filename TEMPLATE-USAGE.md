@@ -34,10 +34,9 @@ git init
    - `[Your Name]`, your role, `yourusername`, `youremail@example.com`, `yourwebsite.dev`, project links.
 3. In **Current Projects** and **Experience**, add your entries (or delete "Experience" if it doesn't apply).
 4. In **Tech Stack**, keep only the categories and technologies you use; add any that are missing.
-5. In **Find Me**, keep only the social badges you use and point the links to your profiles.
+5. In **Contact**, keep only the social badges you use (including the email one) and point the links to your profiles.
    Badges use `style=flat`; you can change `logo` and colors at [shields.io](https://shields.io).
-6. In **Contact**, update your email and links.
-7. Delete the **instructions comment** at the top of the README and this file.
+6. Delete the **instructions comment** at the top of the README and this file.
 
 ## 4. Verify before publishing
 

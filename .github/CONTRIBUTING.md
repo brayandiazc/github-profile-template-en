@@ -34,7 +34,7 @@ are wording improvements, new badges, formatting fixes, and clearer translations
 - **Markdown consistency:** properly nested headings, lists, and code blocks. Make sure
   the README renders well on GitHub before opening the PR.
 - **Consistent style:** the tech stack goes in grouped text lists (not badges). The social
-  badges in "Find Me" use [shields.io](https://shields.io) with `style=flat`; keep that style.
+  badges in "Contact" use [shields.io](https://shields.io) with `style=flat`; keep that style.
 - **Placeholders, not real data:** this is a template. Keep the markers
   (✏️ for instructions, `[brackets]` for placeholders) and don't add real personal info.
 - **Clear English:** all content is in English, with a friendly, approachable tone.
