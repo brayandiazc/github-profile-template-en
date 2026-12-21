@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-21
+
 ### Fixed
 
 - **The guide says what to delete from the template.** With "Use this template", the
@@ -33,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 - Issue templates (`.github/ISSUE_TEMPLATE/`) and a pull request template.
 - `.editorconfig`, `.gitignore`, and this `CHANGELOG.md`.
 
-[Unreleased]: https://github.com/brayandiazc/github-profile-template-en/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/brayandiazc/github-profile-template-en/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/brayandiazc/github-profile-template-en/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/brayandiazc/github-profile-template-en/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/brayandiazc/github-profile-template-en/releases/tag/v1.0.0
