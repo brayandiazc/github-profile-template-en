@@ -37,6 +37,11 @@ git init
 5. In **Contact**, keep only the social badges you use (including the email one) and point the links to your profiles.
    Badges use `style=flat`; you can change `logo` and colors at [shields.io](https://shields.io).
 6. Delete the **instructions comment** at the top of the README and this file.
+7. **Delete the template's files** if you created it with "Use this template":
+   `.github/` (all of it), `CHANGELOG.md` and `LICENSE`. Above all
+   `.github/FUNDING.yml`: it points to the template author's account, and if you keep
+   it, your repository shows a "Sponsor" button that isn't yours. Your profile only
+   needs `README.md`.
 
 ## 4. Verify before publishing
 

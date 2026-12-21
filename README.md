@@ -4,6 +4,7 @@
   2. Copy this README.md to that repository: it will show automatically on your profile.
   3. Replace the [bracketed] text and the items marked with ✏️ with your information.
   4. Delete the sections you don't use and this comment. Full guide in TEMPLATE-USAGE.md.
+  5. Delete the .github/ folder, CHANGELOG.md and LICENSE: they belong to the template, not your profile.
 -->
 
 # 👋 [Your Name]
