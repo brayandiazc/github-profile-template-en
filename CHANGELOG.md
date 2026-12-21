@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+
+- **The guide says what to delete from the template.** With "Use this template", the
+  profile inherited `.github/FUNDING.yml` and showed a "Sponsor" button pointing to the
+  template's author, plus its CHANGELOG, license and community files.
+
 ## [1.1.0] - 2026-06-30
 
 ### Changed
